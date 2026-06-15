@@ -16,7 +16,7 @@ A production-quality Flutter chat app built for the **Real-Time Team Chat** asse
 
 ## Features
 
-- **Dummy Authentication** — login with `alice`, `bob`, `carol`, `dave`, or `eve` (password: `password123`)
+- **Dummy Authentication** — login with `aishwarya`, `rakshitha`, or `supriya` (password: `password123`)
 - **Chat Room List** — 6 pre-built channels with member count, online count, last message & unread badge
 - **Real-Time Messaging** — WebSocket (`wss://echo.websocket.events`) with auto-reconnect
 - **Message History** — fetched from REST API (JSONPlaceholder), falls back to local cache
@@ -97,11 +97,9 @@ flutter build apk --release
 ### Demo Login Credentials
 | Username | Password |
 |----------|----------|
-| alice | password123 |
-| bob | password123 |
-| carol | password123 |
-| dave | password123 |
-| eve | password123 |
+| aishwarya | password123 |
+| rakshitha | password123 |
+| supriya | password123 |
 
 ---
 
